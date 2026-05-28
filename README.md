@@ -31,5 +31,5 @@
 - IDE：Visual Studio Code（VSCode）
 ​
 ## 使用素材
-生成AIによるオリジナル素材
+生成AIによるオリジナル素材<br>
 　→ロゴ画像：Gemini（AI画像生成）により独自に出力・加工したものを使用
